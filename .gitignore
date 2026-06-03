@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+dataset/
+dataset.zip
+*.zip
+
+venv/
+.venv/
+env/
+
+.vscode/
+.DS_Store
